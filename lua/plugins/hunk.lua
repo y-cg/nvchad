@@ -1,7 +1,7 @@
 ---@type LazySpec
 return {
   "julienvincent/hunk.nvim",
-  cmd = { "DiffEditor" },
+  cmd = { "HunkDiffView", "HunkDiffEditor" },
   dependencies = { "MunifTanjim/nui.nvim" },
   config = function()
     local function nowrap(win)

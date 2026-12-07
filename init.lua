@@ -1,3 +1,6 @@
+-- Git may pass a locked temporary index when launching its editor; child Git processes need the normal index.
+vim.env.GIT_INDEX_FILE = nil
+
 vim.g.base46_cache = vim.fn.stdpath "data" .. "/base46/"
 vim.g.mapleader = "\\"
 -- Disable Neovim 0.13+ built-in directory explorer to prevent conflicts with oil.nvim
